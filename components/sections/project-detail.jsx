@@ -131,6 +131,11 @@ export function ProjectDetail({ project }) {
                 View source
               </Link>
             )}
+            {!project.github && project.privateRepo && (
+              <span className="inline-flex items-center justify-center rounded-md border border-border bg-surface px-4 py-2 text-sm font-medium text-text-secondary">
+                Private Repository
+              </span>
+            )}
           </div>
         </div>
 

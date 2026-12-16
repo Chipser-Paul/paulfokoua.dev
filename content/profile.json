@@ -10,18 +10,18 @@
   "email": "chipseremmanuel@gmail.com",
   "phone": "+237 675 952 537",
   "photo": "/images/profile.jpg",
-  "shortSummary": "Backend & Full-Stack Software Engineer with 3+ years of hands-on experience building shipped web products, typed REST APIs, and AI-assisted workflows. Proven track record delivering production backend systems for on-demand platforms (GlitGo), full-stack commercial client e-commerce (Candy Beauty), and AI recruitment platforms (TalentOS) with automated testing, CI/CD, and Docker. Strong focus on API contract discipline, database integrity (PostgreSQL, MongoDB), and clean architecture across TypeScript, Python, Node.js, and React.",
-  "bio": "I am a backend and full-stack software engineer based in Douala, Cameroon, focused on building reliable, test-backed web products and distributed services. My background spans freelance production backend engineering at GlitGo (developing Node.js/Express APIs, MongoDB/Firebase data models, and Next.js admin tools for an on-demand vehicle platform in the US and France), paid commercial delivery at Candy Beauty (shipping an end-to-end e-commerce store with Stripe and Next.js 14), and web development at VIM Solutions.\n\nI specialize in bridging scalable backend systems (FastAPI, Express, Django, PostgreSQL, Docker) with modern, accessible frontend interfaces (React 19, Next.js, Tailwind CSS) and grounded AI capabilities (RAG, structured outputs, agent loops). I value clear API boundaries, automated test coverage, and deployable documentation over hype.",
+  "shortSummary": "Backend & Full-Stack Software Engineer building shipped web products, typed REST APIs, and AI-assisted workflows. Proven track record delivering SaaS licensing interfaces (SL FINANCIAL), production backend systems for on-demand platforms (GlitGo), diaspora directory APIs (Afrikagora), full-stack commercial client e-commerce (Candy Beauty), and AI recruitment platforms (TalentOS) with automated testing, CI/CD, and Docker. Strong focus on API contract discipline, database integrity (PostgreSQL, MongoDB), and clean architecture across TypeScript, Python, Node.js, and React.",
+  "bio": "I am a backend and full-stack software engineer based in Douala, Cameroon, focused on building reliable, test-backed web products and distributed services. My background spans full-stack engineering at SL FINANCIAL (Central Licensing Admin UI, OpenAPI-aligned state & security flows, and automated E2E testing), freelance production backend engineering at GlitGo (Node.js/Express APIs, MongoDB/Firebase data models, and Next.js admin tools for an on-demand vehicle platform in the US and France), diaspora directory APIs at Afrikagora, paid commercial delivery at Candy Beauty (Stripe Checkout and Next.js 14), and web development at VIM Solutions.\n\nI specialize in bridging scalable backend systems (FastAPI, Express, Django, PostgreSQL, Docker) with modern, accessible frontend interfaces (React 19, Next.js, Tailwind CSS) and grounded AI capabilities (RAG, structured outputs, agent loops). I value clear API boundaries, automated test coverage, and deployable documentation over hype.",
   "mission": "To engineer dependable, high-performance web systems and developer tools where clean architecture, type safety, test-driven reliability, and practical product thinking come standard.",
   "availability": {
     "openToWork": true,
     "status": "Available immediately",
     "availableFrom": "Available immediately",
-    "workTypes": ["Full-Time", "Contract", "Part-Time", "Paid Internship"],
+    "workTypes": ["Full-Time", "Contract", "Part-Time"],
     "workplaceTypes": ["Remote"],
     "regions": ["Worldwide", "EMEA", "Africa", "UTC+1"],
     "preferredRoles": ["Backend Engineer", "Full-Stack Engineer", "Software Engineer"],
-    "details": "Available immediately for full-time, contract, part-time, and paid internships (remote)."
+    "details": "Available immediately for full-time, contract, and part-time remote roles."
   },
   "currentFocus": [
     "Backend APIs, data modeling, and service architecture",

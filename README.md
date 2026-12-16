@@ -27,7 +27,7 @@ LinkedIn: https://www.linkedin.com/in/fokoua-paul-emmanuel
 
 ## Featured Work
 
-- Candy Beauty - Cameroon-focused beauty e-commerce store with Next.js, TypeScript, Prisma, PostgreSQL, NextAuth, Stripe test checkout, FCFA pricing, and protected admin tools.
+- Candy Beauty - Cameroon-focused beauty e-commerce store with Next.js, TypeScript, Prisma, PostgreSQL, NextAuth, Stripe Checkout, FCFA pricing, and protected admin tools.
 - TalentOS - AI recruitment platform with React, Express, TypeScript, PostgreSQL, Drizzle, OpenAI workflows, Docker, CI, and tested API behavior.
 - Cameroon Tech Jobs - Django job board for Cameroon tech hiring with company/seeker dashboards, applications, interviews, notifications, and deployment on Render.
 - Forex Signal Bot - Python/MetaTrader 5 trading research system with SMC-style analysis, risk management, backtesting, and dashboard tooling.

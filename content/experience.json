@@ -4,6 +4,24 @@
     {
       "id": "exp-001",
       "order": 1,
+      "company": "SL FINANCIAL",
+      "position": "Full Stack Engineer (Full-time)",
+      "location": "Littoral, Cameroon (On-site)",
+      "startDate": "2026-11-01",
+      "endDate": null,
+      "current": true,
+      "employmentType": "Full-time / On-site",
+      "description": "Engineered the Central Licensing Admin UI to manage SaaS licenses, activations, and audit trails in full alignment with OpenAPI specifications.",
+      "responsibilities": [
+        "Engineered the Central Licensing Admin UI (TypeScript, ES Modules, .NET 10/11) to manage SaaS licenses, activations, and audit trails in full alignment with OpenAPI specifications.",
+        "Built resilient client-side state and security flows, including per-intent Idempotency-Key reuse, 409 conflict handling, strict UTC date validation, and production bundle gating to strip dev secrets and mock endpoints.",
+        "Developed automated headless DOM verification and live end-to-end API smoke test suites ahead of the private beta launch."
+      ],
+      "technologies": ["TypeScript", "ES Modules", ".NET 10/11", "OpenAPI", "Automated DOM & E2E Testing"]
+    },
+    {
+      "id": "exp-002",
+      "order": 2,
       "company": "GlitGo",
       "companyUrl": "https://glitgo.com",
       "position": "Backend Developer (Freelance)",
@@ -22,45 +40,45 @@
       "technologies": ["Node.js", "Express.js", "MongoDB", "Firebase", "OAuth", "Next.js", "React", "Flutter", "Git", "GitHub", "Docker"]
     },
     {
-      "id": "exp-002",
-      "order": 2,
-      "company": "Independent Product Engineering",
-      "position": "Backend & Full-Stack Software Engineer",
-      "location": "Douala, Cameroon",
-      "startDate": "2023-01-01",
-      "endDate": null,
-      "current": false,
-      "employmentType": "Independent",
-      "description": "Parallel engineering track covering TalentOS, CHIP AI, Cameroon Tech Jobs, and the Algorithmic Trading & Signal System, with emphasis on backend APIs, full-stack products, AI-assisted workflows, databases, testing, and deployment.",
-      "responsibilities": [
-        "Engineered and deployed independent systems including TalentOS (AI recruitment platform), CHIP AI (personal AI engineering assistant), Cameroon Tech Jobs (Django job board), and the Algorithmic Trading & Signal System.",
-        "Built full-stack and backend systems using TypeScript, React 19, Next.js, Python, FastAPI, Django, PostgreSQL, SQLite, and Docker.",
-        "Developed AI routing, RAG retrieval workflows, typed OpenAPI contracts, automated testing suites, and production CI/CD pipelines."
-      ],
-      "technologies": ["TypeScript", "React", "Next.js", "Python", "FastAPI", "Django", "PostgreSQL", "SQLite", "Docker", "OpenAI API", "Gemini API"]
-    },
-    {
       "id": "exp-003",
       "order": 3,
-      "company": "Candy Beauty",
-      "companyUrl": "https://candy-beauty.vercel.app",
-      "position": "Full-Stack Developer (Paid Client Project)",
-      "location": "Remote",
-      "startDate": "2024-03-01",
-      "endDate": "2024-04-30",
+      "company": "Afrikagora",
+      "position": "Software Developer (Freelance)",
+      "location": "United States (Remote)",
+      "startDate": "2024-05-01",
+      "endDate": "2025-01-31",
       "current": false,
-      "employmentType": "Client Project",
-      "description": "Delivered a full-stack e-commerce storefront with user authentication, protected admin dashboard, product CRUD management, cart, Stripe checkout, FCFA pricing, image uploads, and SEO.",
+      "employmentType": "Freelance / Remote",
+      "description": "Engineered and integrated RESTful APIs and production database schemas powering a diaspora business directory and regional events discovery platform.",
       "responsibilities": [
-        "Delivered a full-stack e-commerce storefront with user authentication, protected admin dashboard, product CRUD management, cart, Stripe checkout, FCFA pricing, image uploads, and SEO.",
-        "Implemented cart and checkout flows, product CRUD, image upload, order management, SEO metadata, and responsive UI.",
-        "Configured Prisma, PostgreSQL on Neon, NextAuth.js authentication, Stripe test checkout, seed data, and Vercel deployment."
+        "Engineered and integrated RESTful APIs powering the platform's diaspora business directory and regional events discovery workflows.",
+        "Designed, maintained, and optimized production database schemas supporting structured business listings, event schedules, and user search queries.",
+        "Integrated third-party services and internal data pipelines for reliable content updates and frontend-to-backend synchronization."
       ],
-      "technologies": ["Next.js 14", "TypeScript", "Prisma", "PostgreSQL", "NextAuth.js", "Stripe", "Tailwind CSS", "Vercel"]
+      "technologies": ["REST APIs", "Database Architecture", "Third-Party Integrations", "Data Pipelines"]
     },
     {
       "id": "exp-004",
       "order": 4,
+      "company": "Candy Beauty",
+      "companyUrl": "https://candy-beauty.vercel.app",
+      "position": "Full-Stack Developer (Freelance)",
+      "location": "Remote",
+      "startDate": "2024-03-01",
+      "endDate": "2024-04-30",
+      "current": false,
+      "employmentType": "Freelance / Remote",
+      "description": "Delivered a full-stack e-commerce storefront with user authentication, protected admin dashboard, product CRUD management, cart, Stripe Checkout, FCFA pricing, image uploads, and SEO.",
+      "responsibilities": [
+        "Delivered a full-stack e-commerce storefront with user authentication, protected admin dashboard, product CRUD management, cart, Stripe Checkout, FCFA pricing, image uploads, and SEO.",
+        "Implemented cart and checkout flows, product CRUD, image upload, order management, SEO metadata, and responsive UI.",
+        "Configured Prisma, PostgreSQL on Neon, NextAuth.js authentication, Stripe Checkout, seed data, and Vercel deployment."
+      ],
+      "technologies": ["Next.js 14", "TypeScript", "Prisma", "PostgreSQL", "NextAuth.js", "Stripe", "Tailwind CSS", "Vercel"]
+    },
+    {
+      "id": "exp-005",
+      "order": 5,
       "company": "VIM Solutions",
       "position": "Web Development Intern",
       "location": "Douala, Cameroon",

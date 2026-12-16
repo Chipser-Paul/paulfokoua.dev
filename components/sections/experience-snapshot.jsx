@@ -1,12 +1,12 @@
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
-import { loadCurrentExperience } from '@/lib/loaders/experience'
+import { loadExperience } from '@/lib/loaders/experience'
 import { ExperienceCard } from '@/components/cards/experience-card'
 
 export function ExperienceSnapshot() {
-  const experience = loadCurrentExperience()
+  const experiences = loadExperience().slice(0, 2)
 
-  if (!experience) return null
+  if (experiences.length === 0) return null
 
   return (
     <section className="container mx-auto px-4 py-16 md:py-24">
@@ -26,8 +26,10 @@ export function ExperienceSnapshot() {
         </Link>
       </div>
 
-      <div className="max-w-2xl">
-        <ExperienceCard experience={experience} />
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        {experiences.map((experience) => (
+          <ExperienceCard key={experience.id} experience={experience} />
+        ))}
       </div>
 
       <div className="mt-8 sm:hidden">

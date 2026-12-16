@@ -10,9 +10,8 @@
       "startYear": 2025,
       "endYear": 2026,
       "status": "Completed (2025 – 2026)",
-      "gpa": "2.92/4.00",
+      "gpa": null,
       "achievements": [
-        "Completed with GPA: 2.92/4.00",
         "B.Tech Capstone: Algorithmic Trading & Signal System on XAUUSDm"
       ],
       "description": "Bachelor of Technology programme in Software Engineering focused on advanced backend development, distributed systems, database architecture, and algorithmic design."

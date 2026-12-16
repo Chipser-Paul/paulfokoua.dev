@@ -36,7 +36,7 @@
       "order": 4,
       "date": "2026-06-30",
       "title": "Completed B.Tech in Software Engineering",
-      "description": "Graduated with Bachelor of Technology in Software Engineering from IUGET Bonamoussadi (University of Bamenda affiliate) with GPA 2.92/4.00.",
+      "description": "Graduated with Bachelor of Technology in Software Engineering from IUGET Bonamoussadi (University of Bamenda affiliate).",
       "category": "education",
       "sourceType": "education",
       "sourceId": "edu-001"
@@ -76,7 +76,7 @@
       "order": 8,
       "date": "2024-04-30",
       "title": "Delivered Candy Beauty e-commerce platform",
-      "description": "Completed a paid full-stack beauty e-commerce project with authentication, admin dashboard, Stripe test checkout, FCFA pricing, and Vercel deployment.",
+      "description": "Completed a paid full-stack beauty e-commerce project with authentication, admin dashboard, Stripe Checkout, FCFA pricing, and Vercel deployment.",
       "category": "career",
       "sourceType": "experience",
       "sourceId": "exp-003"

@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils/cn'
 import { ProjectImage } from '@/components/ui/project-image'
 
 export function ProjectCard({ project }) {
-  const { title, shortDescription, techStack, status, slug, github, liveDemo, type, capstone, images = [], thumbnail, coverImage } = project
+  const { title, shortDescription, techStack, status, slug, github, liveDemo, type, capstone, privateRepo, images = [], thumbnail, coverImage } = project
   const firstImage = thumbnail || coverImage || images[0]
   const isDeployed = status === 'deployed'
   const imageAlt = slug === 'glitgo'
@@ -100,6 +100,11 @@ export function ProjectCard({ project }) {
               <Code2 className="h-3.5 w-3.5" />
               GitHub
             </Link>
+          )}
+          {!github && privateRepo && (
+            <span className="inline-flex items-center gap-1 rounded-md bg-surface px-2.5 py-1 text-xs font-medium text-text-secondary">
+              Private Repository
+            </span>
           )}
           <Link href={`/projects/${slug}`} className="text-sm text-primary hover:text-primary-hover transition-colors">
             Details

@@ -4,7 +4,7 @@ import { site } from '@/lib/constants/site'
 import { loadProfile } from '@/lib/loaders/profile'
 
 const proofPoints = [
-  { label: '3+ years', detail: 'hands-on development' },
+  { label: '5 Production Roles', detail: 'US Remote & Regional Teams' },
   { label: 'Paid client work', detail: 'Candy Beauty e-commerce' },
   { label: '25 tests', detail: 'TalentOS API quality gates' },
   { label: '4 live projects', detail: 'deployed and documented' },
@@ -106,7 +106,7 @@ export function Hero() {
                 <Rocket className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <div>
                   <p className="text-sm font-medium text-text">Candy Beauty</p>
-                  <p className="mt-1 text-sm leading-relaxed text-text-secondary">Paid e-commerce delivery with auth, admin, Stripe test checkout, FCFA pricing, and production deployment.</p>
+                  <p className="mt-1 text-sm leading-relaxed text-text-secondary">Paid e-commerce delivery with auth, admin, Stripe Checkout, FCFA pricing, and production deployment.</p>
                 </div>
               </div>
               <div className="flex gap-3">

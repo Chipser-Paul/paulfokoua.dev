@@ -119,6 +119,9 @@ export default function Resume() {
                         {project.github && (
                           <Link href={project.github} target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-hover">GitHub</Link>
                         )}
+                        {!project.github && project.privateRepo && (
+                          <span className="rounded bg-surface px-2 py-0.5 text-text-secondary">Private Repository</span>
+                        )}
                       </div>
                     </div>
                     <p className="mt-2 text-sm leading-relaxed text-text-secondary">{project.shortDescription}</p>

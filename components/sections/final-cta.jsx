@@ -16,7 +16,7 @@ export function FinalCTA() {
               Looking for a backend or full-stack engineer who can ship and explain the system clearly?
             </h2>
             <p className="max-w-2xl text-sm leading-relaxed text-text-secondary md:text-base">
-              I am open to software engineering opportunities, internships, collaborations, and practical product work where reliability, clean APIs, databases, and user-facing delivery matter.
+              I am open to remote software engineering opportunities, technical collaborations, and product engineering work where reliability, clean APIs, databases, and user-facing delivery matter.
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               {profile.availability.preferredRoles.map((role) => (
